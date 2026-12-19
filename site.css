@@ -292,7 +292,9 @@ strong { font-weight: 600; color: var(--ink); }
 @keyframes defile { to { transform: translateX(-50%); } }
 
 /* ---------- Projets phares ---------- */
-.project-column { display: grid; align-content: start; gap: 1.6rem; }
+.project-demo { margin: 0 1.2rem 1rem; }
+.project-demo summary { cursor: pointer; color: var(--ink-2); padding: .6rem 0; }
+.other-projects { margin-top: 2.5rem; }
 .feature-grid { display: grid; align-items: start; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
 .feature {
   display: flex; flex-direction: column; overflow: hidden;
