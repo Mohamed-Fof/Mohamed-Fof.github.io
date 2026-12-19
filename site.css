@@ -193,7 +193,7 @@ strong { font-weight: 600; color: var(--ink); }
 
 /* ---------- Sections ---------- */
 .section { padding: clamp(5rem, 11vh, 8rem) 0; position: relative; }
-.section-tight { padding-top: 0; }
+.section-tight { padding-top: clamp(1.5rem, 4vw, 3.5rem); }
 .section-alt { background: var(--bg-alt); }
 .section-head { max-width: 760px; margin-bottom: clamp(2.5rem, 6vh, 3.5rem); }
 .kicker {
