@@ -296,6 +296,9 @@ strong { font-weight: 600; color: var(--ink); }
 .project-demo summary { cursor: pointer; color: var(--ink-2); padding: .6rem 0; }
 .other-projects { margin-top: 2.5rem; }
 .feature-grid { display: grid; align-items: stretch; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
+/* Once a demo opens, each card takes only the height of its own content. */
+.feature-grid:has(.project-demo[open]) > .feature:has(.project-demo) { align-self: start; }
+
 .feature {
   display: flex; flex-direction: column; overflow: hidden;
   background: var(--surface); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow);
