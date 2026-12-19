@@ -81,7 +81,7 @@
         <div class="hero-text">
           <p class="badge intro"><span class="dot" aria-hidden="true"></span><span data-i18n-html="hero_badge">Disponible pour un stage dès <strong>avril 2027</strong></span></p>
           <h1 class="intro" data-i18n-html="hero_titre">Mohamed <span class="accent">Fofana</span></h1>
-          <p class="hero-lead intro" data-i18n-html="hero_lead">J’étudie les mathématiques appliquées et la statistique à l’Université Clermont Auvergne, en première année de master. Pour mon projet sur le crédit, j’ai cherché à comprendre pourquoi un modèle jugeait certains dossiers plus risqués quand le revenu augmentait. En assurance auto, ma question est différente : comment comparer des contrats qui ne couvrent pas la même durée ?</p>
+          <p class="hero-lead intro" data-i18n-html="hero_lead">Je suis étudiant en M1 Mathématiques appliquées, Statistique à l’Université Clermont Auvergne. Ma spécialité, c’est la modélisation statistique et économétrique. Ce qui m’intéresse dans l’intelligence artificielle, c’est de partir d’un problème concret, de construire une solution et de vérifier qu’elle aide vraiment la personne qui l’utilise.</p>
           <div class="hero-actions intro">
             <a class="btn btn-solid" href="#projets"><span data-i18n="hero_btn_projets">Voir les projets</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -202,7 +202,7 @@
         <header class="section-head reveal">
           <p class="kicker" data-i18n="projets_kicker">Projets</p>
           <h2 data-i18n="projets_titre">Les questions derrière mes projets</h2>
-          <p data-i18n="projets_intro">Sur les prêts, je voulais comprendre comment le revenu pesait dans une prédiction. Avec les commandes Olist, je suis parti d’une question de client : que deviennent les avis quand un colis arrive en retard ?</p>
+          <p data-i18n="projets_intro">Du risque de crédit aux prix immobiliers, chaque étude pose une question différente. Vous trouverez ici les données utilisées, mes choix de méthode et les outils pour explorer les résultats.</p>
         </header>
 
         <div class="feature-grid">
@@ -245,6 +245,7 @@
             </div>
           </article>
 
+          <div class="project-column">
           <!-- Olist : mini tableau de bord -->
           <article class="feature reveal">
             <div class="feature-visual dash-card">
@@ -272,6 +273,15 @@
               </div>
             </div>
           </article>
+          <article class="feature reveal">
+            <div class="feature-body">
+              <h3 data-i18n="o1_titre">Quels facteurs expliquent les prix immobiliers ?</h3>
+              <p data-i18n="o1_desc">Sur 546 ventes, j’ai estimé trois modèles de régression par moindres carrés pour analyser les liens entre les caractéristiques des logements et leur prix (R² = 0,68). J’ai ensuite abordé la question sous l’angle de la prédiction avec des méthodes de machine learning.</p>
+              <p class="stack mono">Python · Gretl</p>
+              <div class="feature-links"><a class="link" href="https://github.com/Mohamed-Fof/Regression-Lineaire-price-housing-" target="_blank" rel="noopener noreferrer" data-i18n="code">Code source</a></div>
+            </div>
+          </article>
+          </div>
         </div>
 
         <article class="feature-body">
@@ -281,12 +291,7 @@
 
         <!-- Autres projets -->
         <div class="mini-grid">
-          <a class="mini reveal" href="https://github.com/Mohamed-Fof/Regression-Lineaire-price-housing-" target="_blank" rel="noopener noreferrer">
-            <span class="mini-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-6h4v6"/></svg></span>
-            <h4 data-i18n="o1_titre">Prix des logements</h4>
-            <p data-i18n="o1_desc">546 ventes, 3 modèles MCO validés (R² = 0,68), puis prédiction par machine learning.</p>
-            <span class="mini-foot"><span class="mono">Python · Gretl</span><span class="arrow" aria-hidden="true">↗</span></span>
-          </a>
+
           <button class="mini reveal" type="button" data-ouvre-chat>
             <span class="mini-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg></span>
             <h4 data-i18n="o2_titre">Momo, agent conversationnel</h4>
@@ -325,7 +330,7 @@
         <header class="section-head reveal">
           <p class="kicker" data-i18n="parcours_kicker">Parcours</p>
           <h2 data-i18n="parcours_titre">Des mathématiques au terrain</h2>
-          <p data-i18n="parcours_intro">À Abidjan, j’ai étudié les maths et l’informatique. À Grenoble, l’économie m’a amené à travailler sur les réseaux de chaleur puis sur l’espérance de vie. Aujourd’hui, je poursuis mon master à Clermont-Ferrand avec un intérêt particulier pour l’assurance.</p>
+          <p data-i18n="parcours_intro">J’ai étudié les mathématiques et l’informatique à Abidjan, puis l’économie et la statistique à Grenoble. À Clermont-Ferrand, j’approfondis la modélisation et l’apprentissage automatique. L’IA appliquée, la finance, l’assurance et la santé sont autant de domaines où j’aimerais mettre cette formation à profit.</p>
         </header>
 
         <div class="tabs reveal" role="tablist" aria-label="Parcours">

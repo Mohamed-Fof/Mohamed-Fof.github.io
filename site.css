@@ -292,7 +292,8 @@ strong { font-weight: 600; color: var(--ink); }
 @keyframes defile { to { transform: translateX(-50%); } }
 
 /* ---------- Projets phares ---------- */
-.feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
+.project-column { display: grid; align-content: start; gap: 1.6rem; }
+.feature-grid { display: grid; align-items: start; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
 .feature {
   display: flex; flex-direction: column; overflow: hidden;
   background: var(--surface); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow);
@@ -357,7 +358,7 @@ strong { font-weight: 600; color: var(--ink); }
 .feature-links { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; margin-top: auto; padding-top: 1.4rem; }
 
 /* Autres projets */
-.mini-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1rem; margin-top: 1.6rem; }
+.mini-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; margin-top: 1.6rem; }
 .mini {
   position: relative; display: flex; flex-direction: column; gap: .5rem; width: 100%;
   padding: 1.4rem; border-radius: 20px; background: var(--surface); border: 1px solid var(--line);
