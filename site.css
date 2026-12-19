@@ -254,7 +254,6 @@ strong { font-weight: 600; color: var(--ink); }
 }
 .socials a:hover { color: var(--ink); background: var(--surface); transform: translateY(-2px); }
 
-.hero-portrait { display: block; width: min(100%, 300px); height: auto; margin: 0 auto; border-radius: 12px; }
 .hero-visual { position: relative; justify-self: end; width: 100%; max-width: 780px; margin-right: -2.5rem; }
 .nn { width: 100%; height: auto; overflow: visible; }
 .nn-edges line { stroke: color-mix(in srgb, var(--accent) 22%, var(--line)); stroke-width: 1.2; }

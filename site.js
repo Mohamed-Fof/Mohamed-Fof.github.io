@@ -141,7 +141,7 @@
 
     if (!mouvementReduit) {
       let minuteur = null;
-      const demarrer = () => { if (!minuteur) minuteur = setInterval(signal, 380); };
+      const demarrer = () => { if (!minuteur) minuteur = setInterval(signal, 1200); };
       const arreter = () => { clearInterval(minuteur); minuteur = null; };
       setTimeout(() => {
         if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => (e.isIntersecting && !document.hidden ? demarrer() : arreter())).observe(nn);
